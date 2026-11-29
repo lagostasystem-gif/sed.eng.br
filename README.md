@@ -1,2 +1,5 @@
-# sed.eng.br
-Arquivos publicados do site www.sed.eng.br — SED – Soluções em Engenharia e Desenvolvimento (Maceió-AL)
+# SED – Soluções em Engenharia e Desenvolvimento
+
+Arquivos publicados do site institucional: <https://www.sed.eng.br/>
+
+Este repositório contém apenas o que é servido no site (versão 3.5). Os arquivos são gerados automaticamente: não edite aqui.

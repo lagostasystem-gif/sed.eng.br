@@ -1,0 +1,13 @@
+{
+  "name": "SED — Soluções em Engenharia e Desenvolvimento",
+  "short_name": "SED",
+  "lang": "pt-BR",
+  "start_url": ".",
+  "display": "browser",
+  "background_color": "#0E2138",
+  "theme_color": "#0E2138",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
